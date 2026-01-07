@@ -1,1 +1,1 @@
-# MM_TotalKeywordTime_privacy-policy
+# privacy-policy
